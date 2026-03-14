@@ -26,8 +26,8 @@ const HomeEnterprise = () => {
       };
 
       try {
-        // IMPORTANT: Replace <YOUR_LOCAL_IP> with your computer's actual IP address
-        const response = await fetch('http://<YOUR_LOCAL_IP>:3001/api/footprint', {
+        // For local development, use localhost. For physical devices/emulators, replace with your computer's local IP (e.g., 'http://192.168.1.5:3001/api/footprint')
+        const response = await fetch('http://localhost:3001/api/footprint', {
           method: 'POST',
           headers: {
             'Content-Type': 'application/json',
